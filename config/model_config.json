@@ -1,0 +1,41 @@
+{
+  "model_configs": {
+    "small": {
+      "model_name": "microsoft/DialoGPT-small",
+      "description": "Lightweight conversational model, fast inference",
+      "memory_usage": "~1GB",
+      "recommended_for": "Testing and development"
+    },
+    "medium": {
+      "model_name": "microsoft/DialoGPT-medium", 
+      "description": "Balanced performance and resource usage",
+      "memory_usage": "~2-3GB",
+      "recommended_for": "General use cases"
+    },
+    "gpt2": {
+      "model_name": "gpt2",
+      "description": "Classic GPT-2 model for text generation",
+      "memory_usage": "~1GB",
+      "recommended_for": "Simple text generation"
+    },
+    "phi2": {
+      "model_name": "microsoft/phi-2",
+      "description": "Small but capable model with good reasoning",
+      "memory_usage": "~3GB",
+      "recommended_for": "Code and reasoning tasks"
+    }
+  },
+  "server_settings": {
+    "default_max_tokens": 150,
+    "default_temperature": 0.7,
+    "default_top_p": 0.9,
+    "max_concurrent_requests": 10,
+    "request_timeout": 300
+  },
+  "hardware_optimization": {
+    "use_cuda": true,
+    "use_mps": false,
+    "cpu_threads": 4,
+    "memory_fraction": 0.8
+  }
+}
